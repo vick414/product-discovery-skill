@@ -1,4 +1,6 @@
-# How to Install
+# product-discovery-skill
+
+## How to Install
 
 `git clone <repository_URL>`
 
@@ -11,7 +13,7 @@
 `cp ~/product-discovery-skill/SKILL.md`
 `~/.claude/skills/product-discovery/SKILL.md`
 
-# How to invoke it
+## How to invoke it
 
 Codex
 `$product-discovery`
@@ -23,8 +25,8 @@ OpenCode
 `Use the product-discovery skill.`
 
 
-# Example of use
-## OpenCode
+## Example of use
+### OpenCode
 
 Prompt #1:
 
@@ -40,4 +42,4 @@ mis proyectos de electrónica, impresión 3D y coches RC.
 Quiero que cuestiones mis ideas antes de definir
 los requisitos del producto.
 ```
-# product-discovery-skill
+
